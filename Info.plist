@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleDevelopmentRegion</key><string>en</string>
+  <key>CFBundleIdentifier</key><string>org.scoreribbon.mac</string>
+  <key>CFBundleName</key><string>Score Ribbon</string>
+  <key>CFBundleDisplayName</key><string>Score Ribbon</string>
+  <key>CFBundleExecutable</key><string>ScoreRibbon</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleIconFile</key><string>Ribbon.icns</string>
+  <key>CFBundleShortVersionString</key><string>1.0</string>
+  <key>CFBundleVersion</key><string>1</string>
+  <key>LSMinimumSystemVersion</key><string>14.0</string>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>NSDocumentsFolderUsageDescription</key><string>Open scores, recordings, and projects you choose from Documents.</string>
+  <key>NSDownloadsFolderUsageDescription</key><string>Open scores, recordings, and projects you choose from Downloads.</string>
+  <key>NSDesktopFolderUsageDescription</key><string>Open scores, recordings, and projects you choose from the Desktop.</string>
+  <key>NSSupportsAutomaticGraphicsSwitching</key><true/>
+  <key>UTExportedTypeDeclarations</key>
+  <array><dict>
+    <key>UTTypeIdentifier</key><string>org.scoreribbon.project</string>
+    <key>UTTypeDescription</key><string>Score Ribbon Project</string>
+    <key>UTTypeConformsTo</key><array><string>public.json</string></array>
+    <key>UTTypeTagSpecification</key><dict>
+      <key>public.filename-extension</key><array><string>scoreribbon</string></array>
+    </dict>
+  </dict></array>
+</dict>
+</plist>
