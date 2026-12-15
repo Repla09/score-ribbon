@@ -1,0 +1,21 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - run: ./build.sh
+      - name: Check that the app bundle starts
+        run: |
+          codesign --verify --strict "build/Score Ribbon.app"
+          "build/Score Ribbon.app/Contents/MacOS/ScoreRibbon" --help
