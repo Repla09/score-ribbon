@@ -291,6 +291,9 @@ func export(project: Project, video: URL, pdf: URL, destination: URL,
     } catch {
         writeFailure = error
     }
+    // FFmpeg encodes the rest of the recording before it exits, even after SIGTERM.
+    // The partial file is discarded, so it can be killed.
+    if writeFailure is CancellationError, process.isRunning { kill(process.processIdentifier, SIGKILL) }
     try? pipe.fileHandleForWriting.close()
     process.waitUntilExit()
     if writeFailure is CancellationError { throw CancellationError() }
